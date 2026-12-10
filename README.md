@@ -190,7 +190,7 @@ the vault, assume it can read anything in it.
 
 ## Author
 
-Created by [Michael Morley](https://www.morley.cloud) ([LinkedIn](https://www.linkedin.com/in/michaelmorleyau/)).
+Created by [Michael Morley](https://michael.morley.cloud) ([LinkedIn](https://www.linkedin.com/in/michaelmorleyau/)).
 
 ## License
 
